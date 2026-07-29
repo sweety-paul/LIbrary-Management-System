@@ -1,0 +1,74 @@
+Project :- Bank Management System
+
+Class 1: Account
+
+Variables (Account_holder_details) :
+-account_holder
+-account_number
+-balance
+-pin
+-history 
+
+Methods:
+-Show balance
+-verify pin
+-deposit
+-withdrawal
+-Change pin
+-Transfer
+-Show_history
+
+Class 2: Bank
+
+Variables (Account_holders) :
+-accounts
+
+Methods:
+-add_account
+-search_account
+-Show_accounts
+-load_files
+-save_files
+
+Class 3: ATM 
+
+Variables:
+-Bank
+
+Methods:
+-login
+-menu
+-start
+
+Bank Management System:-
+Class 4: Bank System
+
+                Bank System
+                      │
+      ┌───────────────┼───────────────┐
+      │               │               │
+ Create Account   Search Account    ATM
+      │               │               │
+      ▼               ▼               ▼
+                 Bank Class
+                      │
+      ┌───────────────┼───────────────┐
+      │               │               │
+ Search        Add Account      Show Accounts
+                      │
+                      ▼
+                Account Objects
+                      │
+      ┌───────────────┼───────────────┐
+      │               │               │
+ Deposit          Withdraw        Transfer
+
+
+                 Bank Management System
+                         │
+        ┌────────────────┼─────────────────┐
+        │                │                 │
+   Create Account      Search         Open ATM
+        │                │                 │
+        ▼                ▼                 ▼
+      Bank            Bank.search()     ATM.start()
